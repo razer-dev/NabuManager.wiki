@@ -1,4 +1,4 @@
-## Follow these steps for integrating NabuManager in your app
+## Just 7 simple steps
 
 1. Register your app in the Dev Hub from http://developer.razerzone.com/nabu/ It will have to be approved to get an App Id
 2. Follow the steps listed here: http://developer.razerzone.com/nabu/guides/develop-ios/ to set up your Xcode project
